@@ -1,4 +1,4 @@
-export const nome = "John Doe";
+export const nome = "Alan Pereira";
 
 export const idade = 30;
 
